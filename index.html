@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buka Toko Topup Game Sendiri: Bandingkan 4 Platform dan Mulai Jualan</title>
-<meta name="description" content="Buka toko topup game sendiri tanpa coding. Bandingkan 4 platform reseller, dari yang gratis sampai berbayar, lalu daftar dan mulai jualan.">
+<meta name="description" content="Buat website toko topup game sendiri tanpa coding dan tanpa deposit. Bandingkan 4 platform, gratis atau berbayar, lalu daftar dan mulai jualan.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1b3bd6">
 <link rel="canonical" href="https://tokotopupgame.github.io/hasilkan-uang-dari-topup/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
-<meta property="og:title" content="Buka toko topup game sendiri. Tokonya sudah jadi, kamu tinggal jualan.">
-<meta property="og:description" content="Bandingkan 4 platform reseller topup game, dari yang gratis sampai berbayar, lalu daftar dan mulai jualan.">
+<meta property="og:title" content="Buat website toko topup game sendiri. Tokonya sudah jadi, kamu tinggal jualan.">
+<meta property="og:description" content="Tanpa biaya deposit. Bandingkan 4 platform pembuat toko topup game, gratis atau berbayar, lalu daftar dan mulai jualan.">
 <meta property="og:url" content="https://tokotopupgame.github.io/hasilkan-uang-dari-topup/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3bd6'/%3E%3Cpath d='M9 11h14M9 16h14M9 21h8' stroke='%23ffd23f' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
@@ -61,8 +61,9 @@ section.s{padding:4rem 0}
 .p{display:grid;gap:.9rem 2rem;padding:1.25rem 0;border-top:1px solid var(--line)}
 .p h4{font-size:1.3125rem;line-height:1.25}
 .p p{color:var(--muted);margin-top:.25rem;max-width:34rem}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem}
-.l{display:inline-flex;align-items:center;min-height:48px;color:var(--blue);font-weight:600;text-underline-offset:3px}
+.acts{display:grid;gap:.25rem;align-items:center}
+.acts .btn{padding-left:1rem;padding-right:1rem;text-align:center}
+.l{display:inline-flex;align-items:center;justify-content:center;min-height:48px;color:var(--blue);font-weight:600;text-underline-offset:3px}
 .code{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:.2rem .75rem;margin-top:.5rem;background:#fff;border:2px dashed var(--ink);border-radius:8px;font:inherit;color:var(--ink);cursor:pointer}
 .code code{font:700 1rem ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 .code span{color:var(--blue);font-weight:700}
@@ -75,26 +76,49 @@ footer{padding:2.5rem 0 3rem;font-size:.9375rem;color:#d6dcff}
 footer p+p{margin-top:.75rem}
 footer a{color:#fff;font-weight:600;text-underline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1.25rem}
+nav{display:flex;flex-wrap:wrap;gap:0 1.25rem}
+nav a{display:inline-flex;align-items:center;min-height:48px;color:#fff;font-weight:600;text-underline-offset:3px}
+nav a[aria-current]{text-decoration:underline}
+.ex{background:var(--mist)}
+.ex p,.glos dd{color:var(--muted)}
+.ex .big{margin-top:1rem;max-width:44rem;font-size:1.1875rem;color:var(--ink)}
+.cols{display:grid;gap:1.75rem;margin-top:1.75rem}
+.ex h3{font-size:1.25rem;line-height:1.25;margin-bottom:.4rem}
+.glos{margin-top:1.5rem;max-width:44rem}
+.glos div{padding:.9rem 0;border-top:1px solid var(--line)}
+.glos dt{font-weight:700}
+.imp ul{margin:1.25rem 0 0 1.25rem;max-width:44rem}
+.imp li+li{margin-top:.7rem}
+.imp a,.prose a{color:var(--blue);font-weight:600;text-underline-offset:3px}
+.prose{max-width:46rem}
+.prose h1{font-size:clamp(2rem,5vw,3rem);max-width:none;margin-bottom:1rem}
+.prose h2{font-size:1.5rem;margin:2rem 0 .5rem}
+.prose p+p,.prose ul{margin-top:.75rem}
+.prose ul{margin-left:1.25rem}
+.prose li+li{margin-top:.35rem}
 @media (min-width:48rem){
 .hero .w{grid-template-columns:1.15fr .85fr}
 .printer{justify-self:end}
 .steps{grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.p{grid-template-columns:1fr auto;align-items:center}
+.cols{grid-template-columns:repeat(3,1fr);gap:2.5rem}
 }
+@media (min-width:36rem){.acts{grid-template-columns:repeat(2,minmax(0,15.5rem));gap:0 1rem}}
+@media (min-width:60rem){.p{grid-template-columns:1fr auto;align-items:center}}
 </style>
 </head>
 <body>
 <header class="dark">
-<div class="w"><a class="brand" href="https://tokotopupgame.github.io/">Toko Topup Game</a></div>
+<div class="w bar"><a class="brand" href="./">Toko Topup Game</a><nav aria-label="Menu utama"><a href="about.html">Tentang</a><a href="contact.html">Kontak</a><a href="disclaimer.html">Disclaimer</a></nav></div>
 </header>
 <main>
 <section class="hero dark">
 <div class="w">
 <div>
-<h1>Buka toko topup game sendiri. Tokonya sudah jadi, kamu tinggal jualan.</h1>
-<p class="lead">Pilih platform reseller, daftar, lalu dapat halaman toko seperti contoh di bawah. Setiap pelanggan yang top up lewat tokomu memberi kamu untung.</p>
+<h1>Buat website toko topup game sendiri. Tokonya sudah jadi, kamu tinggal jualan.</h1>
+<p class="lead">Halaman ini mengajakmu membuat website toko topup game milikmu sendiri, lengkap dengan nama tokomu. Pilih platform, daftar, lalu tokomu siap dibagikan.</p>
 <a class="btn" href="#platform">Pilih platform</a>
-<p class="note">Mulai dari yang gratis. Tidak perlu bisa coding.</p>
+<p class="note">Tanpa biaya deposit. Mulai dari yang gratis, tanpa perlu bisa coding.</p>
 </div>
 <div class="printer">
 <figure class="receipt">
@@ -107,6 +131,18 @@ footer a{color:#fff;font-weight:600;text-underline-offset:3px}
 </dl>
 <small>Angka ini hanya ilustrasi. Untung asli berbeda di tiap platform, game, dan produk.</small>
 </figure>
+</div>
+</div>
+</section>
+
+<section class="s ex" id="tentang">
+<div class="w">
+<h2>Halaman ini sebenarnya tentang apa?</h2>
+<p class="big">Ini panduan dan ajakan untuk membuat website toko topup game milikmu sendiri. Kami tidak menjual diamond atau voucher di sini. Kami hanya menunjukkan platform tempat kamu bisa membuat tokomu.</p>
+<div class="cols">
+<div><h3>Topup game itu apa?</h3><p>Isi ulang item di dalam game, misalnya diamond atau voucher. Pemain biasanya membelinya lewat toko online topup.</p></div>
+<div><h3>Toko topup sendiri itu seperti apa?</h3><p>Sebuah website toko dengan namamu sendiri. Pelanggan memilih game dan produk, lalu memesan lewat website itu. Setiap pembelian memberi kamu untung, dan besarnya berbeda di tiap platform.</p></div>
+<div><h3>Kamu dapat apa?</h3><p>Platform menyediakan website toko siap pakai, jadi kamu tidak perlu membuatnya dari nol. Tugas utamamu mempromosikan toko. Cek di tiap platform bagian mana yang diurus platform dan mana yang kamu urus sendiri.</p></div>
 </div>
 </div>
 </section>
@@ -125,40 +161,67 @@ footer a{color:#fff;font-weight:600;text-underline-offset:3px}
 <section class="s" id="platform">
 <div class="w">
 <h2>Empat platform, pilih yang cocok</h2>
-<p class="intro">Semuanya punya contoh toko yang bisa kamu buka dulu. Tombol daftar di bawah memakai tautan referral kami.</p>
+<p class="intro">Tidak ada biaya deposit. Pilihannya hanya dua: gratis atau berbayar. Semuanya punya contoh toko yang bisa kamu buka dulu, dan tombol daftar memakai tautan referral kami.</p>
 
 <h3 class="grp">Gratis</h3>
 <article class="p">
 <div><h4>Fireflazz</h4><p>Daftar gratis. Contoh tokonya ada di zany.fireflazz.com.</p></div>
 <div class="acts">
-<a class="l" href="https://zany.fireflazz.com/" target="_blank" rel="noopener noreferrer">Contoh toko Fireflazz<span class="sr"> (tab baru)</span></a>
 <a class="btn" href="https://fireflazz.com/undang/MUJ4KJ9" target="_blank" rel="sponsored noopener noreferrer">Daftar di Fireflazz<span class="sr"> (tab baru)</span></a>
+<a class="l" href="https://zany.fireflazz.com/" target="_blank" rel="noopener noreferrer">Contoh toko Fireflazz<span class="sr"> (tab baru)</span></a>
 </div>
 </article>
 <article class="p">
 <div><h4>Buylink</h4><p>Daftar gratis lewat portal mitra Buylink.</p></div>
 <div class="acts">
-<a class="l" href="https://buylink.id/zany" target="_blank" rel="noopener noreferrer">Contoh toko Buylink<span class="sr"> (tab baru)</span></a>
 <a class="btn" href="https://mitra.buylink.id/signup?ref=USACXO" target="_blank" rel="sponsored noopener noreferrer">Daftar di Buylink<span class="sr"> (tab baru)</span></a>
+<a class="l" href="https://buylink.id/zany" target="_blank" rel="noopener noreferrer">Contoh toko Buylink<span class="sr"> (tab baru)</span></a>
 </div>
 </article>
 
 <h3 class="grp paid">Berbayar</h3>
 <article class="p">
-<div><h4>GameSquad</h4><p>Berbayar. Daftar sebagai reseller untuk membuka tokomu.</p></div>
+<div><h4>GameSquad</h4><p>Berbayar. Daftar lewat halaman pendaftarannya untuk membuka tokomu.</p></div>
 <div class="acts">
-<a class="l" href="https://zany.gamesquad.id" target="_blank" rel="noopener noreferrer">Contoh toko GameSquad<span class="sr"> (tab baru)</span></a>
 <a class="btn" href="https://zany.gamesquad.id/daftar-reseller?ref=88012" target="_blank" rel="sponsored noopener noreferrer">Daftar di GameSquad<span class="sr"> (tab baru)</span></a>
+<a class="l" href="https://zany.gamesquad.id" target="_blank" rel="noopener noreferrer">Contoh toko GameSquad<span class="sr"> (tab baru)</span></a>
 </div>
 </article>
 <article class="p">
-<div><h4>GrosirTopup</h4><p>Berbayar, tapi ada versi gratis. Masukkan kode voucher ini saat upgrade paket langganan:</p>
+<div><h4>GrosirTopup</h4><p>Ada versi gratis. Paket berbayarnya memberi fitur lebih banyak. Masukkan kode voucher ini saat upgrade paket langganan:</p>
 <button class="code" type="button" data-copy="GT1237J2NB" aria-label="Salin kode voucher GT1237J2NB"><code>GT1237J2NB</code><span aria-live="polite">Salin</span></button></div>
 <div class="acts">
-<a class="l" href="https://zany.grosirtopup.com" target="_blank" rel="noopener noreferrer">Contoh toko GrosirTopup<span class="sr"> (tab baru)</span></a>
 <a class="btn" href="https://grosirtopup.com" target="_blank" rel="sponsored noopener noreferrer">Daftar di GrosirTopup<span class="sr"> (tab baru)</span></a>
+<a class="l" href="https://zany.grosirtopup.com" target="_blank" rel="noopener noreferrer">Contoh toko GrosirTopup<span class="sr"> (tab baru)</span></a>
 </div>
 </article>
+</div>
+</section>
+
+<section class="s imp">
+<div class="w">
+<h2>Hal penting sebelum mulai</h2>
+<ul>
+<li>Tidak ada biaya deposit. Pilihannya hanya gratis atau berbayar.</li>
+<li>Ini bukan cara cepat kaya. Penghasilan bergantung pada margin, harga pesaing, dan jumlah pelanggan yang kamu dapat.</li>
+<li>Baca biaya dan syarat langsung di situs platform. Harga dan aturan bisa berubah kapan saja.</li>
+<li>Daftar hanya lewat situs resmi platform. Jangan transfer uang ke orang yang mengaku mewakili platform.</li>
+<li>Kami bukan pemilik atau pihak resmi platform mana pun, dan tombol daftar memakai tautan referral kami. Baca <a href="disclaimer.html">disclaimer lengkap</a>.</li>
+</ul>
+</div>
+</section>
+
+<section class="s ex">
+<div class="w">
+<h2>Istilah yang sering muncul</h2>
+<dl class="glos">
+<div><dt>Platform</dt><dd>Layanan yang menyediakan website toko dan daftar produk topup untukmu.</dd></div>
+<div><dt>Deposit</dt><dd>Uang yang disetor lebih dulu ke platform untuk dipakai belanja produk. Di platform pada halaman ini, tidak ada biaya deposit.</dd></div>
+<div><dt>Modal dan untung</dt><dd>Modal adalah harga beli dari platform. Untung adalah harga jual dikurangi modal.</dd></div>
+<div><dt>Kode referral</dt><dd>Kode milik orang yang mengajakmu daftar. Orang itu bisa mendapat bonus dari platform.</dd></div>
+<div><dt>Kode voucher</dt><dd>Kode yang kamu masukkan di platform. Di GrosirTopup, kode ini dimasukkan saat upgrade paket langganan.</dd></div>
+<div><dt>Paket langganan</dt><dd>Paket berbayar di sebuah platform. Isi dan biayanya berbeda di tiap platform.</dd></div>
+</dl>
 </div>
 </section>
 
@@ -166,7 +229,7 @@ footer a{color:#fff;font-weight:600;text-underline-offset:3px}
 <div class="w">
 <h2>Pertanyaan yang sering muncul</h2>
 <div class="faq">
-<details><summary>Perlu modal untuk mulai?</summary><p>Fireflazz dan Buylink gratis untuk daftar. GrosirTopup punya versi gratis, sedangkan GameSquad berbayar. Cek biaya terbaru di halaman masing-masing sebelum mendaftar.</p></details>
+<details><summary>Perlu deposit atau modal untuk mulai?</summary><p>Tidak ada biaya deposit. Pilihannya hanya gratis atau berbayar. Fireflazz dan Buylink gratis. GrosirTopup punya versi gratis, dan paket berbayarnya memberi fitur lebih banyak. GameSquad berbayar. Cek biaya terbaru di halaman masing-masing sebelum mendaftar.</p></details>
 <details><summary>Berapa untung yang bisa didapat?</summary><p>Besarnya beda di tiap platform, game, dan produk. Lihat daftar harga di dashboard platform sebelum menentukan harga jual. Tidak ada jaminan penghasilan.</p></details>
 <details><summary>Harus bisa bikin website?</summary><p>Tidak. Platform menyediakan halaman toko siap pakai, seperti yang bisa kamu lihat di tiap contoh toko.</p></details>
 <details><summary>Kenapa tombol daftar memakai tautan referral?</summary><p>Halaman ini dibuat oleh pemilik kode referral. Kalau kamu daftar lewat tautan di sini, pembuat halaman bisa mendapat bonus dari platform.</p></details>
@@ -176,6 +239,7 @@ footer a{color:#fff;font-weight:600;text-underline-offset:3px}
 </main>
 <footer class="dark">
 <div class="w">
+<nav aria-label="Halaman lain"><a href="about.html">Tentang</a><a href="contact.html">Kontak</a><a href="disclaimer.html">Disclaimer</a></nav>
 <p>Halaman ini memuat tautan referral. Kami tidak berafiliasi resmi dengan platform yang disebut dan tidak menjamin penghasilan.</p>
 <p>Mau bandingkan lebih banyak platform topup? <a href="https://tokotopupgame.github.io/">Lihat daftar lengkap di Toko Topup Game</a>.</p>
 </div>
